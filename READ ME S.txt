@@ -1,0 +1,89 @@
+# 🏋️ Automated Gym Class Booking System (Python + Selenium)
+
+## 📌 Overview
+This project automates the process of **registering, logging in, filtering schedules, booking classes, and validating bookings** on a sample gym website ([App Brewery Gym](https://appbrewery.github.io/gym/)).
+
+The system simulates a real user journey:
+1. Log in (or register if user does not exist)
+2. Filter classes by day/week
+3. Search and select the desired class by time
+4. Book or join the waitlist automatically
+5. Validate the booking on the **My Bookings** page
+6. Print booking summary (new classes booked, waitlisted, and totals)
+
+## 🛠️ Tech Stack
+- **Python 3.11+**
+- **Selenium WebDriver**
+- **ChromeDriver**
+- **Logging** (stream + file logging)
+
+## ⚙️ Features
+- ✅ **Auto Login / Register** with configurable user credentials  
+- ✅ **Class Search** by date & time (with time normalization for reliability)  
+- ✅ **Smart Booking**:
+  - Skips if already booked
+  - Books if available
+  - Joins waitlist if full  
+- ✅ **Validation** on "My Bookings" page (checks both booked & waitlisted lists)  
+- ✅ **Comprehensive Logging** to console and file (`Automating-gym.log`)  
+- ✅ **Booking Summary Report** with totals  
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```bash
+	git clone https://github.com/<your-username>/automated-gym-booking.git
+	cd automated-gym-booking
+
+### 2. Install Dependencies
+
+### 3. Update User Configuration
+
+- Inside main.py, update:
+	USER_NAME = "your-name"
+	USER_EMAIL = "your-email@test.com"
+	USER_PASSWORD = "your-password"
+
+### 4. Run the Script
+	python main.py
+
+📖 Sample Log Output
+INFO - Successfully logged in
+INFO - Filtering by date...
+INFO - Found class for 09:00 AM
+INFO - Booked class - HIIT Class at 09:00 AM
+INFO - Validation booking...
+INFO - Successfully booked HIIT Class at 09:00 AM
+
+📊 Example Summary
+----------------Summary-----------------
+New class booked : 1
+New class waitlisted : 0
+---------My Booking page Summary--------
+Total booked classes : 15
+Total waitlisted classes : 3
+
+📚 Learning Outcomes
+
+Building robust automation scripts with Selenium
+
+Handling dynamic DOMs, stale elements, and wait conditions
+
+Writing structured, modular, and reusable code
+
+Implementing logging & validation for automation testing
+
+🙌 Acknowledgments
+
+**Udemy course inspiration
+
+📜 License
+
+MIT © <Anuruddika P>
+
+👋 Contact
+
+Anuruddika Punchihewage
+Email: anuruddika.codes@gmail.com · LinkedIn: linkedin.com/in/anuruddika-p-883372385
+
+
